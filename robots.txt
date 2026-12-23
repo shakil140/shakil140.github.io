@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shakil140.github.io/sitemap.xml
