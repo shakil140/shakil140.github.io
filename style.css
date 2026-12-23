@@ -192,6 +192,15 @@ pre { max-height: 300px; margin: 6px 0 0; padding: 16px; overflow: auto; border-
 .ads p { font-size: 1.2rem; line-height: 1.5; }
 .ads p + p { margin-top: 14px; }
 
+/* ---- the online RPG ---- */
+
+.rift { background: #151c31; color: #f5f0ea; padding-block: clamp(60px, 8vw, 112px); }
+.rift > .wrap { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 36px clamp(32px, 6vw, 88px); align-items: center; }
+.rift .lead { margin: 18px 0 14px; }
+.rift .links { margin-top: 14px; }
+.rift .shots { order: -1; }
+.rift .shots img { aspect-ratio: 9 / 16; background: #26304d; }
+
 /* ---- the Assamese game ---- */
 
 .assam { background: #0d5560; color: #f3fbf7; padding-block: clamp(60px, 8vw, 112px); }
@@ -228,7 +237,8 @@ pre { max-height: 300px; margin: 6px 0 0; padding: 16px; overflow: auto; border-
 /* ---- smaller screens ---- */
 
 @media (max-width: 860px) {
-  .maker, .split, .big, .ads, .assam > .wrap { grid-template-columns: minmax(0, 1fr); }
+  .maker, .split, .big, .ads, .rift > .wrap, .assam > .wrap { grid-template-columns: minmax(0, 1fr); }
+  .rift .shots { order: 0; }
   .own { grid-template-columns: minmax(0, 1fr); }
   .wish { line-height: 2.15; margin-top: 18px; }
   .wish select { padding-block: 9px 6px; }
