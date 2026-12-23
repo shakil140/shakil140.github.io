@@ -17,4 +17,4 @@ Plain HTML, CSS and JavaScript, made with Claude Code. No build step and no libr
 npx serve
 ```
 
-The clips, names and store pictures belong to Snack Play, CrazyLabs and BouncyComet.
+The clips, names and store pictures belong to Snack Play, CrazyLabs, EduVerse Studio and BouncyComet.

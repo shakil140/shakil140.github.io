@@ -19,11 +19,11 @@ for (const clip of clips) {
   watch.observe(clip);
 }
 
-for (const img of document.querySelectorAll('.icon img, .shots img')) {
+for (const img of document.querySelectorAll('.icon img, .shots img, .frames img')) {
   const gone = () => {
-    const row = img.closest('.shots');
+    const row = img.closest('.shots, .frames');
     img.remove();
-    if (row && !row.children.length) row.remove();
+    if (row && !row.querySelector('img')) row.remove();
   };
   if (img.complete && !img.naturalWidth && img.currentSrc) gone();
   else img.addEventListener('error', gone);
