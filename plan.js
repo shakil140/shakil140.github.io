@@ -2,7 +2,7 @@
 // 1. write()  makes a rough level plan, mistakes included.
 // 2. check()  tests the plan with plain code and repairs it.
 // 3. solve()  is the bot. It must win before a visitor sees the game.
-// No AI runs here. Flappye does this job with an LLM, a server and Unity.
+// No AI runs here.
 
 export const HEROES = {
   dice: { label: 'a rolling dice', name: 'The dice', height: 2.1, seconds: 0.66 },

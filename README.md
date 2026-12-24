@@ -11,7 +11,7 @@ The first screen is a small game. You change a word, and the level is built agai
 | `art.js` | Draws everything with canvas shapes. No image files. |
 | `site.js` | Plays the clips when you can see them, and draws the timeline. |
 
-Plain HTML, CSS and JavaScript, made with Claude Code. No build step and no libraries. To run it on your PC:
+Plain HTML, CSS and JavaScript. No build step and no libraries. To run it on your PC:
 
 ```
 npx serve
